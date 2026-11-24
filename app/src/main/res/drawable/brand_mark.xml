@@ -1,0 +1,6 @@
+<inset xmlns:android="http://schemas.android.com/apk/res/android"
+    android:drawable="@drawable/brand_cat"
+    android:insetLeft="20%"
+    android:insetTop="17%"
+    android:insetRight="20%"
+    android:insetBottom="23%" />

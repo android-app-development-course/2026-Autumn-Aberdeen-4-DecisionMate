@@ -1,0 +1,15 @@
+<resources>
+    <style name="Theme.DecisionMate.Launch" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">#342323</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/brand_mark</item>
+        <item name="postSplashScreenTheme">@style/Theme.DecisionMate</item>
+    </style>
+    <style name="Theme.DecisionMate" parent="Theme.DecisionMate.Base" />
+    <style name="Theme.DecisionMate.Base" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:colorAccent">#913A33</item>
+        <item name="android:windowBackground">#F7F2EA</item>
+        <item name="android:windowSoftInputMode">adjustResize</item>
+    </style>
+</resources>
